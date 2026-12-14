@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>偏心一下</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="recommender.js" defer></script>
+  <script src="memory.js" defer></script>
+  <script src="xing.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="#home" class="brand"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 40 40">
+        <rect width="40" height="40" rx="14" fill="#75364c"/>
+        <path d="M18 32C14 26 5 21 7 13C9 6 16 7 19 13C24 5 33 10 32 17C31 24 23 28 18 32Z" fill="#ffd9cc"/>
+        <circle cx="30" cy="9" r="4" fill="#ffcc7a"/>
+      </svg>偏心一下</a>
+      <a id="settings" href="#prefs" hidden>我的偏好</a>
+      <svg class="sprig" aria-hidden="true" focusable="false" viewBox="0 0 100 78" width="96" height="75">
+        <path d="M9 73Q56 68 65 28M35 66Q50 50 40 31M55 50Q69 50 81 41" stroke="#768568" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+        <path d="M37 64Q19 65 16 47Q34 49 37 64M45 59Q66 66 79 54Q60 51 45 59" fill="#99a080"/>
+        <path d="M43 49Q31 43 30 33Q43 37 43 49M68 47Q77 36 90 37Q81 48 68 47" fill="#b9bb92"/>
+        <path d="M41 33C34 32 28 22 34 20C38 18 39 22 42 22C49 19 48 28 41 33" fill="#e69378"/>
+        <path d="M64 24C49 25 47 12 56 12Q60 11 64 17C61 4 78 0 75 16C86 6 95 23 76 25C91 30 77 43 70 29C68 44 51 35 64 24" fill="#ef9d81"/>
+        <path d="M67 25C56 31 51 20 59 19Q64 19 67 25M68 24Q65 13 71 12C76 13 73 20 68 24M69 25Q79 20 80 26Q79 32 69 25" fill="#ffbf91"/>
+        <circle cx="68" cy="24" r="4" fill="#994a44"/><circle cx="67" cy="23" r="2" fill="#ffd899"/>
+      </svg>
+    </header>
+    <div id="screen"></div>
+    <p id="status" role="status" aria-live="polite" aria-atomic="true"></p>
+  </main>
+  <dialog id="goodbye" aria-labelledby="farewell" aria-modal="true" role="dialog">
+    <p id="farewell">不论生活过的怎样，请对自己偏心一下</p>
+    <button id="goodbye-ok" type="button" class="primary full">好</button>
+  </dialog>
+  <dialog id="xing-dialog" aria-labelledby="xing-caption" aria-describedby="xing-message" aria-modal="true">
+    <p class="eyebrow" id="xing-caption"></p>
+    <div id="xing-scene"></div>
+    <p id="xing-message"></p>
+    <p id="xing-source" class="hint"></p>
+    <button id="xing-close" type="button" class="primary full">好，收到啦</button>
+  </dialog>
+</body>
+</html>

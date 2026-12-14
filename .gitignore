@@ -1,0 +1,12 @@
+build/
+__pycache__/
+*.pyc
+.env
+*.keystore
+*.apk
+*.aab
+*.jks
+*.p12
+.env.*
+!.env.example
+*.log

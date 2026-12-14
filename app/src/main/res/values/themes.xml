@@ -1,0 +1,10 @@
+<resources>
+    <style name="PianxinTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#fcf6ed</item>
+        <item name="android:statusBarColor">#fcf6ed</item>
+        <item name="android:navigationBarColor">#fcf6ed</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:colorAccent">#75364c</item>
+    </style>
+</resources>
